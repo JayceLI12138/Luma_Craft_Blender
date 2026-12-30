@@ -1,10 +1,15 @@
 {
-    "version":  "1.0.0",
-    "date":  "2026-12-25",
-    "changelog":  "Luma Craft Blender v1.0.0 正式发布（兼容 Blender 4.2 ~ 5.4，支持 Cycles / EEVEE / Octane / Redshift）：\n\n- 视口交互布光（Light Paint）：高光反射 / 法线直射 / 轮廓光 / 阴影挡光，11 套 3D 贴面准星、4K HiDPI 交互 HUD、高光锁点、镜像灯与环形阵\n- HDR 画布（HDR Canvas）：实时 60fps 球面绘制与代理光预览、14 种灯片形态、手绘曲线与涂抹光、多天空/多环境槽、灯片与 3D 区域光双向互转及大纲同步、原生区域光连线/断线、4K EXR/HDR 导出与 KeyShot 导入\n- 光型屏（Scrim）与路径光型屏：35 套影棚预设、贝塞尔衰减曲线与多图层路径光带，最高 4K EXR 输出\n- 穹顶光 / 光域网（IES）/ GSG 素材库：3D 轨迹球实时旋转、球面模糊、外部素材库一键扫描与跨窗拖放\n- 背景工作台（Backdrop）与 3D 物理收束（Spread）：160 套渐变预设、文字/光带/Gobo/特效多图层海报合成、自动贴合相机与纯相机背景、3D 遮光罩 0° 完全闭合与视口手柄实时调节\n- 全模块关键帧动画、3D 视口区域光角标/全幅纹理可视化、8 国语言实时热切换与云端自动更新",
+    "version":  "1.01R1",
+    "date":  "2026-12-30",
+    "changelog":  "Luma Craft Blender v1.01R1 更新说明：\n1. 重构 HDR 画布灯片与 3D 区域光双向互转：采用远场切平面光学投影，转换前后形态、柔边、渐变、半切与亮度完全一致，并修复转回画布后灯片消失的问题。\n2. 设置面板新增视口绘制鼠标与准星多套方案：提供 11 套绘制准星（6 套描边线框 + 5 套实体/光斑填充）、3 种系统指针模式、区域光与画布独立缩放滑块及实时 SVG 预览。\n3. 新增 Light Studio 一键转换功能（导入 Light Studio）：支持免装原插件直接转换当前场景中的 HDR Light Studio / Blender Light Studio 灯光，或导入 .hdi / .hdri / .c4d / .blend 项目为可编辑画布环境槽与灯片。",
     "download_page":  "https://github.com/JayceLI12138/Luma_Craft_Blender/releases",
-    "package_url":  "https://github.com/JayceLI12138/Luma_Craft_Blender/releases/download/v1.0.0/Luma_Craft_Blender_v1.0.0.zip",
+    "package_url":  "https://github.com/JayceLI12138/Luma_Craft_Blender/releases/download/v1.01R1/Luma_Craft_Blender_v1.01R1.zip",
     "history":  [
+                    {
+                        "version":  "1.01R1",
+                        "date":  "2026-12-30",
+                        "notes":  "Luma Craft Blender v1.01R1 更新说明：\n1. 重构 HDR 画布灯片与 3D 区域光双向互转：采用远场切平面光学投影，转换前后形态、柔边、渐变、半切与亮度完全一致，并修复转回画布后灯片消失的问题。\n2. 设置面板新增视口绘制鼠标与准星多套方案：提供 11 套绘制准星（6 套描边线框 + 5 套实体/光斑填充）、3 种系统指针模式、区域光与画布独立缩放滑块及实时 SVG 预览。\n3. 新增 Light Studio 一键转换功能（导入 Light Studio）：支持免装原插件直接转换当前场景中的 HDR Light Studio / Blender Light Studio 灯光，或导入 .hdi / .hdri / .c4d / .blend 项目为可编辑画布环境槽与灯片。"
+                    },
                     {
                         "version":  "1.0.0",
                         "date":  "2026-12-25",
@@ -12,15 +17,15 @@
                     }
                 ],
     "files":  {
-                  "4.2":  "https://github.com/JayceLI12138/Luma_Craft_Blender/releases/download/v1.0.0/Luma_Craft_Blender_v1.0.0.zip",
-                  "4.3":  "https://github.com/JayceLI12138/Luma_Craft_Blender/releases/download/v1.0.0/Luma_Craft_Blender_v1.0.0.zip",
-                  "4.4":  "https://github.com/JayceLI12138/Luma_Craft_Blender/releases/download/v1.0.0/Luma_Craft_Blender_v1.0.0.zip",
-                  "4.5":  "https://github.com/JayceLI12138/Luma_Craft_Blender/releases/download/v1.0.0/Luma_Craft_Blender_v1.0.0.zip",
-                  "5.0":  "https://github.com/JayceLI12138/Luma_Craft_Blender/releases/download/v1.0.0/Luma_Craft_Blender_v1.0.0.zip",
-                  "5.1":  "https://github.com/JayceLI12138/Luma_Craft_Blender/releases/download/v1.0.0/Luma_Craft_Blender_v1.0.0.zip",
-                  "5.2":  "https://github.com/JayceLI12138/Luma_Craft_Blender/releases/download/v1.0.0/Luma_Craft_Blender_v1.0.0.zip",
-                  "5.3":  "https://github.com/JayceLI12138/Luma_Craft_Blender/releases/download/v1.0.0/Luma_Craft_Blender_v1.0.0.zip",
-                  "5.4":  "https://github.com/JayceLI12138/Luma_Craft_Blender/releases/download/v1.0.0/Luma_Craft_Blender_v1.0.0.zip",
-                  "universal":  "https://github.com/JayceLI12138/Luma_Craft_Blender/releases/download/v1.0.0/Luma_Craft_Blender_v1.0.0.zip"
+                  "4.2":  "https://github.com/JayceLI12138/Luma_Craft_Blender/releases/download/v1.01R1/Luma_Craft_Blender_v1.01R1.zip",
+                  "4.3":  "https://github.com/JayceLI12138/Luma_Craft_Blender/releases/download/v1.01R1/Luma_Craft_Blender_v1.01R1.zip",
+                  "4.4":  "https://github.com/JayceLI12138/Luma_Craft_Blender/releases/download/v1.01R1/Luma_Craft_Blender_v1.01R1.zip",
+                  "4.5":  "https://github.com/JayceLI12138/Luma_Craft_Blender/releases/download/v1.01R1/Luma_Craft_Blender_v1.01R1.zip",
+                  "5.0":  "https://github.com/JayceLI12138/Luma_Craft_Blender/releases/download/v1.01R1/Luma_Craft_Blender_v1.01R1.zip",
+                  "5.1":  "https://github.com/JayceLI12138/Luma_Craft_Blender/releases/download/v1.01R1/Luma_Craft_Blender_v1.01R1.zip",
+                  "5.2":  "https://github.com/JayceLI12138/Luma_Craft_Blender/releases/download/v1.01R1/Luma_Craft_Blender_v1.01R1.zip",
+                  "5.3":  "https://github.com/JayceLI12138/Luma_Craft_Blender/releases/download/v1.01R1/Luma_Craft_Blender_v1.01R1.zip",
+                  "5.4":  "https://github.com/JayceLI12138/Luma_Craft_Blender/releases/download/v1.01R1/Luma_Craft_Blender_v1.01R1.zip",
+                  "universal":  "https://github.com/JayceLI12138/Luma_Craft_Blender/releases/download/v1.01R1/Luma_Craft_Blender_v1.01R1.zip"
               }
 }
